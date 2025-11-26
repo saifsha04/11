@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+
+/* Global resets (optional) */
+html, body, #root { height: 100%; }
+body { margin: 0; }
+
+/* Custom font families are loaded via index.html if you add fonts there */
+
+/* Spotlight helpers (if you want to tweak entrance a bit) */
+@keyframes slideDown {
+  from { transform: translateY(-40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.title-fade-in {
+  animation: slideDown 700ms cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+ @font-face {
+      font-family: 'SHARY'; /* Choose a name for your font */
+      src: url('../public/18a837814584453d-s.p.woff') format('woff2'),
+      
+    }
